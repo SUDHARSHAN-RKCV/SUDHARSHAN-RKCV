@@ -16,7 +16,7 @@ stack    : Python · Active Directory · SIEM/EDR Telemetry · Cloud Infrastruct
 - 🔭 **Targeting Full-Time Offensive / Penetration Testing Roles**.
 - 🛠️ Engineering **custom security automation tooling** using Python to streamline vulnerability checks and log analysis.
 - 🛡️ Building unguided exploits to bypass defensive controls, endpoint telemetry, and SIEM alerting structures.
-- 📜 Cert Track: **eCPPT & eCIR** (Targets: Jan 2027) ➡️ **OSCP** (Target: Mid-2027) ➡️ **OSEP** (2027).
+- 📜 Cert Track: **eCPPT & eCIR** (Targets: Mar 2027) ➡️ **OSCP** (Target: Mid-2027) ➡️ **OSEP** (2027).
 
 ---
 
